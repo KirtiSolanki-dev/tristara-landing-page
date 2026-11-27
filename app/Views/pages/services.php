@@ -1,17 +1,19 @@
 <?php
-$pageTitle = 'Academic Gadget Arsenal — Tristara IT Solutions';
+$pageTitle = 'Academic Gadget Arsenal - Tristara IT Solutions';
 $currentPage = 'services';
+$pageDescription = 'Explore Tristara IT Solutions academic services: essay writing, full-stack programming, thesis and dissertations, SPSS data analysis, LaTeX decks, and urgent 6-12h delivery.';
+$canonicalUrl = 'https://tristaraitsolutions.com/services';
 require_once __DIR__ . '/../layouts/header.php';
 ?>
 
 <!-- HERO HEADER (PANDA & LYRA ACADEMIC GADGET ARSENAL) -->
-<section style="padding: 150px 0 70px; background: radial-gradient(circle at 50% 15%, rgba(0, 194, 255, 0.18) 0%, transparent 65%), radial-gradient(circle at 85% 60%, rgba(123, 97, 255, 0.12) 0%, transparent 55%), #071528; text-align: center; border-bottom: 1px solid rgba(0, 194, 255, 0.18); position: relative; overflow: hidden;">
+<section class="page-hero-fullscreen" style="padding: 150px 0 70px; background: radial-gradient(circle at 50% 15%, rgba(0, 194, 255, 0.18) 0%, transparent 65%), radial-gradient(circle at 85% 60%, rgba(123, 97, 255, 0.12) 0%, transparent 55%), #071528; text-align: center; border-bottom: 1px solid rgba(0, 194, 255, 0.18); position: relative; overflow: hidden;">
   <div class="container">
     <div class="hero-badge funky-badge yellow" style="margin-bottom: 16px;">
-      <span>✨</span> PANDA & LYRA'S ACADEMIC GADGET ARSENAL
+      PANDA & LYRA'S ACADEMIC GADGET ARSENAL
     </div>
     <h1 style="font-size: clamp(2.4rem, 4.5vw, 3.4rem); font-weight: 800; color: #ffffff; margin-bottom: 20px; line-height: 1.2;">
-      Panda &amp; Lyra's Academic Gadgets for <span class="gradient-text">Guaranteed A+ Grades</span>
+      Panda &amp; Lyra's Academic Gadgets for Guaranteed A+ Grades
     </h1>
     <p class="section-desc" style="margin: 0 auto; max-width: 740px; font-size: 1.15rem; color: #cbd5e1; line-height: 1.75;">
       From urgent 6-hour emergency deadlines and zero-bug software architectures to comprehensive master dissertations. Deploy our 6 specialized academic solutions backed by enterprise software engineers and Ph.D. scholars.
@@ -73,7 +75,7 @@ require_once __DIR__ . '/../layouts/header.php';
               <span style="width: 11px; height: 11px; border-radius: 50%; background: #eab308; display: inline-block;"></span>
               <span style="width: 11px; height: 11px; border-radius: 50%; background: #22c55e; display: inline-block;"></span>
             </div>
-            <span style="color: #cbd5e1; font-size: 0.78rem; font-weight: 600;">StarByteCode.py &mdash; Tristara IDE</span>
+            <span style="color: #cbd5e1; font-size: 0.78rem; font-weight: 600;">StarByteCode.py - Tristara IDE</span>
             <span style="background: rgba(34, 197, 94, 0.15); border: 1px solid rgba(34, 197, 94, 0.4); color: #4ade80; font-size: 0.72rem; font-weight: 700; padding: 3px 10px; border-radius: 20px;">TESTS: 18/18 PASS</span>
           </div>
           <div style="padding: 22px 20px; font-size: 0.88rem; line-height: 1.8; color: #38bdf8;">
@@ -119,7 +121,7 @@ require_once __DIR__ . '/../layouts/header.php';
     </div>
 
     <!-- ========================================================
-         MODULE 03: ZEN TIME-WARP PORTAL (Urgent 6–12h Turnaround)
+         MODULE 03: ZEN TIME-WARP PORTAL (Urgent 6-12h Turnaround)
          ======================================================== -->
     <div style="display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center; background: radial-gradient(circle at 90% 15%, rgba(225, 29, 72, 0.12) 0%, transparent 50%), radial-gradient(circle at 10% 85%, rgba(0, 194, 255, 0.08) 0%, transparent 50%), linear-gradient(145deg, #0d1b31 0%, #071528 100%) !important; border: 1.5px solid rgba(225, 29, 72, 0.35) !important; border-radius: 32px; padding: 48px; box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6) !important;" class="step-row service-card">
       <div class="reveal-left">
@@ -129,7 +131,7 @@ require_once __DIR__ . '/../layouts/header.php';
             EXPRESS DEADLINE WARP
           </span>
         </div>
-        <h2 style="font-size: 2rem; font-weight: 800; color: #ffffff; margin-bottom: 14px;">⏳ Zen Time-Warp Portal · Urgent 6–12h Emergency Turnaround</h2>
+        <h2 style="font-size: 2rem; font-weight: 800; color: #ffffff; margin-bottom: 14px;">⏳ Zen Time-Warp Portal · Urgent 6-12h Emergency Turnaround</h2>
         <p style="color: #f1f5f9; font-size: 1.04rem; line-height: 1.8; margin-bottom: 24px; font-weight: 400;">
           When your assignment is due tomorrow morning and you are in full panic mode, Panda's Zen Time-Warp Portal warps your emergency submission into reality. Our 24/7 emergency response desks in Surat, London, and Sydney mobilize subject experts for rapid 6-to-12 hour turnarounds.
         </p>
@@ -342,7 +344,7 @@ require_once __DIR__ . '/../layouts/header.php';
               </th>
               <th style="padding: 20px 24px; font-size: 1rem; color: #0284c7; font-weight: 800; background: rgba(2, 132, 199, 0.06); border-left: 2px solid #0284c7; border-right: 2px solid rgba(2, 132, 199, 0.15);">
                 <div style="display: flex; align-items: center; gap: 8px;">
-                  <span>✨</span> Tristara IT Solutions
+                  Tristara IT Solutions
                 </div>
               </th>
               <th style="padding: 20px 24px; font-size: 0.95rem; color: #64748b; font-weight: 700;">
@@ -372,7 +374,7 @@ require_once __DIR__ . '/../layouts/header.php';
             <tr style="border-bottom: 1px solid #f1f5f9;">
               <td style="padding: 18px 24px; color: #1e293b; font-weight: 600; font-size: 0.95rem;">Emergency Turnaround</td>
               <td style="padding: 18px 24px; color: #15803d; font-weight: 700; font-size: 0.95rem; background: rgba(2, 132, 199, 0.03); border-left: 2px solid #0284c7; border-right: 2px solid rgba(2, 132, 199, 0.15);">
-                <span style="color: #16a34a; font-weight: 900; margin-right: 6px;">✓</span> Express 6 &ndash; 12 hours Zen Time-Warp delivery window
+                <span style="color: #16a34a; font-weight: 900; margin-right: 6px;">✓</span> Express 6 - 12 hours Zen Time-Warp delivery window
               </td>
               <td style="padding: 18px 24px; color: #ef4444; font-size: 0.95rem;">
                 <span style="font-weight: 900; margin-right: 6px;">✕</span> Frequent delays and missed university deadlines
@@ -409,7 +411,7 @@ require_once __DIR__ . '/../layouts/header.php';
 <section style="padding: 100px 0; background: radial-gradient(circle at 50% 50%, rgba(0, 194, 255, 0.15) 0%, transparent 65%), #071528; border-top: 1px solid rgba(0, 194, 255, 0.18); text-align: center; position: relative; overflow: hidden;">
   <div class="container">
     <div class="hero-badge funky-badge cyan" style="margin-bottom: 18px;">
-      <span>✨</span> 24/7 DEDICATED ACADEMIC DISPATCH DESK
+      24/7 DEDICATED ACADEMIC DISPATCH DESK
     </div>
     <h2 style="font-size: clamp(2.2rem, 4vw, 2.9rem); font-weight: 800; color: #ffffff; margin-bottom: 18px; line-height: 1.25;">
       Ready to Deploy Your Academic Solution?

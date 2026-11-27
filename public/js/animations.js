@@ -1,5 +1,5 @@
 /* ===================================================
-   TRISTARA IT SOLUTIONS — animations.js
+   TRISTARA IT SOLUTIONS - animations.js
    Scroll-triggered reveals, number counter animations,
    hero parallax, and infinite carousel setup.
    =================================================== */

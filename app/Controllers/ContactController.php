@@ -53,6 +53,10 @@ class ContactController extends Controller {
             $errors['instructions'] = 'Please provide brief assignment instructions or project details (at least 5 characters).';
         }
 
+        if (empty($post['consent_given'])) {
+            $errors['consent_given'] = 'Please accept the Privacy Policy and consent to data collection before submitting.';
+        }
+
         // Return validation errors if any
         if (!empty($errors)) {
             $this->json([

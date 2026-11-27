@@ -1,19 +1,21 @@
 <?php
-$pageTitle = 'How It Works — Tristara IT Solutions | Academic Workflow';
+$pageTitle = 'How It Works - Tristara IT Solutions | Academic Workflow';
 $currentPage = 'how-it-works';
+$pageDescription = 'Discover how Tristara IT Solutions delivers A+ academic submissions in 4 transparent stages: requirement ingestion, specialist pairing, zero-AI build, and on-time handover.';
+$canonicalUrl = 'https://tristaraitsolutions.com/how-it-works';
 require_once __DIR__ . '/../layouts/header.php';
 ?>
 
 <!-- ==========================================
      SECTION 1: PAGE HEADER (DARK THEME)
      ========================================== -->
-<section style="padding: 160px 0 70px; background: radial-gradient(circle at 50% 15%, rgba(0, 194, 255, 0.18) 0%, transparent 65%), radial-gradient(circle at 85% 60%, rgba(123, 97, 255, 0.12) 0%, transparent 55%), #071528; text-align: center; border-bottom: 1px solid rgba(0, 194, 255, 0.18); position: relative; overflow: hidden;">
+<section class="page-hero-fullscreen" style="padding: 160px 0 70px; background: radial-gradient(circle at 50% 15%, rgba(0, 194, 255, 0.18) 0%, transparent 65%), radial-gradient(circle at 85% 60%, rgba(123, 97, 255, 0.12) 0%, transparent 55%), #071528; text-align: center; border-bottom: 1px solid rgba(0, 194, 255, 0.18); position: relative; overflow: hidden;">
   <div class="container">
     <div class="hero-badge funky-badge cyan" style="margin-bottom: 18px;">
-      <span>✨</span> 4-STAGE PANDA &amp; LYRA ACADEMIC PIPELINE
+      4-STAGE PANDA &amp; LYRA ACADEMIC PIPELINE
     </div>
     <h1 style="font-size: clamp(2.4rem, 4.5vw, 3.4rem); font-weight: 800; color: #ffffff; margin-bottom: 20px; line-height: 1.2;">
-      How Tristara Works: <span class="gradient-text">Your Path to Excellence</span>
+      How Tristara Works: Your Path to Excellence
     </h1>
     <p class="section-desc" style="margin: 0 auto; max-width: 720px; font-size: 1.15rem; color: #cbd5e1; line-height: 1.75;">
       From initial rubric ingestion to peer-reviewed writing, Turnitin similarity verification, and on-time distinction delivery. Complete peace of mind through structured milestones.
@@ -46,7 +48,7 @@ require_once __DIR__ . '/../layouts/header.php';
 </section>
 
 <!-- ==========================================
-     SECTION 3: STAGE 01 — REQUIREMENT INGESTION (LIGHT THEME)
+     SECTION 3: STAGE 01 - REQUIREMENT INGESTION (LIGHT THEME)
      ========================================== -->
 <section class="hiw-stage-section hiw-stage-1" style="background: #ffffff; border-bottom: 1px solid #e2e8f0; position: relative;">
   <div class="container hiw-stage-grid">
@@ -95,7 +97,7 @@ require_once __DIR__ . '/../layouts/header.php';
 </section>
 
 <!-- ==========================================
-     SECTION 4: STAGE 02 — SPECIALIST PAIRING & BLUEPRINT (DARK THEME)
+     SECTION 4: STAGE 02 - SPECIALIST PAIRING & BLUEPRINT (DARK THEME)
      ========================================== -->
 <section class="hiw-stage-section hiw-stage-2" style="background: radial-gradient(circle at 85% 30%, rgba(0, 194, 255, 0.12) 0%, transparent 50%), linear-gradient(180deg, #071528 0%, #0c1f3d 100%); border-bottom: 1px solid rgba(0, 194, 255, 0.18); position: relative;">
   <div class="container hiw-stage-grid">
@@ -108,7 +110,7 @@ require_once __DIR__ . '/../layouts/header.php';
         Faculty Pairing &amp; Research Blueprint
       </h2>
       <p style="color: #cbd5e1; font-size: 1.05rem; line-height: 1.8; margin-bottom: 24px;">
-        We never pass assignments to automated bots or unqualified generalists. Your task is paired with an accredited Ph.D. scholar or senior enterprise engineer who authors a structured research outline—mapping every chapter, methodology, and empirical model.
+        We never pass assignments to automated bots or unqualified generalists. Your task is paired with an accredited Ph.D. scholar or senior enterprise engineer who authors a structured research outline-mapping every chapter, methodology, and empirical model.
       </p>
       
       <!-- Feature Box: Dark Theme -->
@@ -146,7 +148,7 @@ require_once __DIR__ . '/../layouts/header.php';
 </section>
 
 <!-- ==========================================
-     SECTION 5: STAGE 03 — ZERO-AI BUILD & QA AUDIT (LIGHT THEME)
+     SECTION 5: STAGE 03 - ZERO-AI BUILD & QA AUDIT (LIGHT THEME)
      ========================================== -->
 <section class="hiw-stage-section hiw-stage-3" style="background: #ffffff; border-bottom: 1px solid #e2e8f0; position: relative;">
   <div class="container hiw-stage-grid">
@@ -197,7 +199,7 @@ require_once __DIR__ . '/../layouts/header.php';
 </section>
 
 <!-- ==========================================
-     SECTION 6: STAGE 04 — ON-TIME HANDOVER & REVISIONS (DARK THEME)
+     SECTION 6: STAGE 04 - ON-TIME HANDOVER & REVISIONS (DARK THEME)
      ========================================== -->
 <section class="hiw-stage-section hiw-stage-4" style="background: radial-gradient(circle at 15% 70%, rgba(245, 158, 11, 0.12) 0%, transparent 50%), radial-gradient(circle at 85% 30%, rgba(0, 194, 255, 0.1) 0%, transparent 50%), linear-gradient(180deg, #071528 0%, #0c1f3d 100%); border-bottom: 1px solid rgba(0, 194, 255, 0.18); position: relative;">
   <div class="container hiw-stage-grid">
@@ -256,22 +258,30 @@ require_once __DIR__ . '/../layouts/header.php';
     <!-- Student Guarantees 4-Grid: Light Theme Cards -->
     <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; margin-bottom: 70px;">
       <div style="background: #ffffff; border: 1.5px solid #dbeafe; border-radius: 20px; padding: 28px 20px; box-shadow: 0 10px 25px rgba(37,99,235,0.06);" class="reveal">
-        <div style="font-size: 2.2rem; margin-bottom: 12px;">🔒</div>
+        <div style="width: 52px; height: 52px; margin: 0 auto 14px; border-radius: 14px; background: #eff6ff; color: #2563EB; display: flex; align-items: center; justify-content: center;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
         <h4 style="font-size: 1.05rem; font-weight: 700; color: #0f172a; margin-bottom: 6px;">100% Privacy</h4>
         <p style="font-size: 0.88rem; color: #64748b; margin: 0; line-height: 1.5;">NDA backed academic confidentiality</p>
       </div>
       <div style="background: #ffffff; border: 1.5px solid #dbeafe; border-radius: 20px; padding: 28px 20px; box-shadow: 0 10px 25px rgba(37,99,235,0.06);" class="reveal">
-        <div style="font-size: 2.2rem; margin-bottom: 12px;">⚡</div>
+        <div style="width: 52px; height: 52px; margin: 0 auto 14px; border-radius: 14px; background: #fef3c7; color: #d97706; display: flex; align-items: center; justify-content: center;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
         <h4 style="font-size: 1.05rem; font-weight: 700; color: #0f172a; margin-bottom: 6px;">On-Time Guarantee</h4>
         <p style="font-size: 0.88rem; color: #64748b; margin: 0; line-height: 1.5;">Delivered before portal deadlines, always</p>
       </div>
       <div style="background: #ffffff; border: 1.5px solid #dbeafe; border-radius: 20px; padding: 28px 20px; box-shadow: 0 10px 25px rgba(37,99,235,0.06);" class="reveal">
-        <div style="font-size: 2.2rem; margin-bottom: 12px;">🎯</div>
+        <div style="width: 52px; height: 52px; margin: 0 auto 14px; border-radius: 14px; background: #ecfdf5; color: #059669; display: flex; align-items: center; justify-content: center;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+        </div>
         <h4 style="font-size: 1.05rem; font-weight: 700; color: #0f172a; margin-bottom: 6px;">0% Plagiarism</h4>
         <p style="font-size: 0.88rem; color: #64748b; margin: 0; line-height: 1.5;">Official Turnitin verification report</p>
       </div>
       <div style="background: #ffffff; border: 1.5px solid #dbeafe; border-radius: 20px; padding: 28px 20px; box-shadow: 0 10px 25px rgba(37,99,235,0.06);" class="reveal">
-        <div style="font-size: 2.2rem; margin-bottom: 12px;">🔄</div>
+        <div style="width: 52px; height: 52px; margin: 0 auto 14px; border-radius: 14px; background: #eef2ff; color: #4f46e5; display: flex; align-items: center; justify-content: center;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+        </div>
         <h4 style="font-size: 1.05rem; font-weight: 700; color: #0f172a; margin-bottom: 6px;">Free Revisions</h4>
         <p style="font-size: 0.88rem; color: #64748b; margin: 0; line-height: 1.5;">14-day comprehensive modification window</p>
       </div>

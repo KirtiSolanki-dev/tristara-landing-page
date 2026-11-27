@@ -1,5 +1,5 @@
 /* ===================================================
-   TRISTARA IT SOLUTIONS — main.js
+   TRISTARA IT SOLUTIONS - main.js
    Core app initialization, navbar scroll state, 
    mobile navigation toggle, FAQ accordion,
    smooth anchor scrolling, and contact form handler.

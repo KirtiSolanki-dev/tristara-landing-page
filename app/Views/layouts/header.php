@@ -3,7 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title><?php echo $pageTitle ?? 'Tristara IT Solutions — Academic Excellence & Assignment Assistance'; ?></title>
+  <title><?php echo htmlspecialchars($pageTitle ?? 'Tristara IT Solutions - Academic Excellence & Assignment Assistance'); ?></title>
+  <meta name="description" content="<?php echo htmlspecialchars($pageDescription ?? 'Get 24/7 expert academic assistance, programming support, research papers, and 100% plagiarism-free assignment help from Tristara IT Solutions.'); ?>">
+  <meta name="keywords" content="<?php echo htmlspecialchars($pageKeywords ?? 'assignment assistance, academic writing, programming help, dissertation support, data analysis, Turnitin verified, Tristara IT Solutions'); ?>">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Tristara IT Solutions">
+  <link rel="canonical" href="<?php echo htmlspecialchars($canonicalUrl ?? 'https://tristaraitsolutions.com/'); ?>">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:site_name" content="Tristara IT Solutions">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="<?php echo htmlspecialchars($pageTitle ?? 'Tristara IT Solutions - Academic Excellence & Assignment Assistance'); ?>">
+  <meta property="og:description" content="<?php echo htmlspecialchars($pageDescription ?? 'Get 24/7 expert academic assistance, programming support, research papers, and 100% plagiarism-free assignment help from Tristara IT Solutions.'); ?>">
+  <meta property="og:url" content="<?php echo htmlspecialchars($canonicalUrl ?? 'https://tristaraitsolutions.com/'); ?>">
+  <meta property="og:image" content="assets/images/hero_lyra_panda_cloud.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="<?php echo htmlspecialchars($pageTitle ?? 'Tristara IT Solutions - Academic Excellence & Assignment Assistance'); ?>">
+  <meta name="twitter:description" content="<?php echo htmlspecialchars($pageDescription ?? 'Get 24/7 expert academic assistance, programming support, research papers, and 100% plagiarism-free assignment help from Tristara IT Solutions.'); ?>">
 
   <!-- Google Fonts: Inter, Plus Jakarta Sans, Poppins -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,9 +30,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/style.css?v=hero_text_closer_v77">
+  <link rel="stylesheet" href="css/style.css?v=dark_card_p_fix_v88">
   <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css?v=hero_text_closer_v77">
+  <link rel="stylesheet" href="css/responsive.css?v=dark_card_p_fix_v88">
 </head>
 <body>
 

@@ -58,6 +58,11 @@ if (strpos($url, 'admin') === 0) {
 // 1. DYNAMIC CONTROLLER / API ROUTES
 // ==========================================
 $apiRoutes = [
+    // Google OAuth 2.0 routes
+    'auth/google'                  => ['controller' => 'App\Controllers\GoogleAuthController', 'action' => 'redirect'],
+    'auth/google-callback'         => ['controller' => 'App\Controllers\GoogleAuthController', 'action' => 'callback'],
+    'auth/logout'                  => ['controller' => 'App\Controllers\GoogleAuthController', 'action' => 'logout'],
+
     // Public API routes
     'contact/submit'               => ['controller' => 'App\Controllers\ContactController', 'action' => 'submit'],
     'api/inquiry'                  => ['controller' => 'App\Controllers\ContactController', 'action' => 'submit'],
@@ -102,7 +107,9 @@ $pageRoutes = [
     'about'        => 'about.php',
     'services'     => 'services.php',
     'how-it-works' => 'how-it-works.php',
-    'contact'      => 'contact.php',
+    'contact'          => 'contact.php',
+    'privacy-policy'   => 'privacy-policy.php',
+    'terms-of-service' => 'terms-of-service.php',
 ];
 
 if (array_key_exists($url, $pageRoutes)) {

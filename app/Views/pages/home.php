@@ -1,28 +1,26 @@
 <?php
-$pageTitle = 'Tristara IT Solutions — Academic Excellence & Assignment Assistance';
+$pageTitle = 'Tristara IT Solutions - Academic Excellence & Assignment Assistance';
 $currentPage = 'home';
+$pageDescription = 'Get 24/7 expert 1-on-1 academic assistance, programming projects, research papers, and 100% Turnitin-verified, plagiarism-free assignment support from Tristara IT Solutions.';
+$canonicalUrl = 'https://tristaraitsolutions.com/';
 require_once __DIR__ . '/../layouts/header.php';
 ?>
 
 
 <!-- ==============================
-     SECTION 1 — HERO
+     SECTION 1 - HERO
      ============================== -->
 <section class="hero hero-exact-mockup hero-fullscreen" id="hero">
   <div class="container hero-exact-grid">
     <!-- Left Column: Enriched Copy, Value Props & Actions -->
     <div class="hero-copy-col">
-      <div class="hero-theme-badge">
-        <span class="badge-sparkle">✨</span> Next-Gen Academic Guidance &amp; Smart Tools
-      </div>
-
       <h1 class="hero-headline">
         <span class="hl-line-1">Your Assignment</span>
         <span class="hl-line-2">Support, Reimagined</span>
       </h1>
       
       <p class="hero-subhead">
-        Get expert 1-on-1 academic assistance, intelligent study gadgets, and friendly companions — <strong>Lyra &amp; Panda</strong> — to turn tough assignments and tight deadlines into guaranteed top grades.
+        Get expert 1-on-1 academic assistance, intelligent study gadgets, and friendly companions - <strong>Lyra &amp; Panda</strong> - to turn tough assignments and tight deadlines into guaranteed top grades.
       </p>
 
       <!-- Key Academic Value Propositions -->
@@ -57,7 +55,7 @@ require_once __DIR__ . '/../layouts/header.php';
         <div class="mini-stat-sep"></div>
         <div class="mini-stat">
           <span class="mini-stat-val">4.9 / 5</span>
-          <span class="mini-stat-lbl">Student Rating ★</span>
+          <span class="mini-stat-lbl">Student Rating <svg class="ui-icon" width="13" height="13" viewBox="0 0 24 24" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
         </div>
       </div>
     </div>
@@ -69,7 +67,7 @@ require_once __DIR__ . '/../layouts/header.php';
 
       <!-- Upper Floating Academic Pill filling top space -->
       <div class="hero-floating-pill pill-top-badge">
-        <span class="pill-sparkle">🎓</span> <span>A+ Distinction Mode</span>
+        <span class="pill-sparkle"><svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span> <span>A+ Distinction Mode</span>
       </div>
 
       <div class="art-visual-stage">
@@ -83,7 +81,7 @@ require_once __DIR__ . '/../layouts/header.php';
         <!-- Main Cloud Character Artwork (Large Display) -->
         <img src="assets/images/hero_lyra_panda_cloud.png?v=free_gadgets_v11" 
              srcset="assets/images/hero_lyra_panda_cloud.png?v=free_gadgets_v11 1x, assets/images/hero_lyra_panda_cloud@2x.png?v=free_gadgets_v11 2x"
-             alt="Lyra and Panda — Your Smart Assignment Companions" 
+             alt="Lyra and Panda - Your Smart Assignment Companions" 
              class="exact-art-img cloud-art-img">
       </div>
 
@@ -96,7 +94,7 @@ require_once __DIR__ . '/../layouts/header.php';
 </section>
 
 <!-- ==============================
-     SECTION 2 — TRUST BAR
+     SECTION 2 - TRUST BAR
      ============================== -->
 <section class="trust-bar">
   <div class="container">
@@ -122,12 +120,12 @@ require_once __DIR__ . '/../layouts/header.php';
 
 
 <!-- ==============================
-     SECTION 2.5 — PANDA'S INTERACTIVE ACADEMIC GADGET VAULT
+     SECTION 2.5 - PANDA'S INTERACTIVE ACADEMIC GADGET VAULT
      ============================== -->
 <section class="gadget-vault-section" id="gadget-vault">
   <div class="container">
     <div style="text-align: center;" class="reveal">
-      <div class="funky-badge yellow">✨ Panda's Magic Academic Arsenal</div>
+      <div class="funky-badge yellow"><svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg> Panda's Magic Academic Arsenal</div>
       <h2 class="section-title" style="margin-top: 14px;">Pick Your Academic Gadget!</h2>
       <p class="section-desc" style="margin: 0 auto;">Click any gadget below to see how Panda and Lyra turn tough homework and tight deadlines into guaranteed A+ grades.</p>
     </div>
@@ -192,18 +190,18 @@ require_once __DIR__ . '/../layouts/header.php';
 </section>
 
 <!-- ==============================
-     SECTION 2.6 — LYRA & PANDA ACADEMIC STORY JOURNEY (5 GADGETS MATCH)
+     SECTION 2.6 - LYRA & PANDA ACADEMIC STORY JOURNEY (5 GADGETS MATCH)
      ============================== -->
 <section class="comparison-section story-journey-section" id="story-journey">
   <div class="container story-compact-container">
     <div style="text-align: center;" class="reveal">
-      <div class="funky-badge cyan" style="font-size: 0.78rem; padding: 4px 14px;">📖 The Story of Lyra &amp; Panda</div>
+      <div class="funky-badge cyan" style="font-size: 0.78rem; padding: 4px 14px;"><svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg> The Story of Lyra &amp; Panda</div>
       <h2 class="section-title" style="margin-top: 10px; font-size: clamp(1.6rem, 2.8vw, 2.2rem);">Struggling Alone vs. The Magic Companion</h2>
       <p class="section-desc" style="margin: 0 auto; max-width: 580px; font-size: 0.92rem;">See how Lyra transformed her academic stress into effortless A+ grades with her new buddy, Panda!</p>
       
       <!-- Mobile Swipe Indicator Pill -->
       <div class="story-swipe-indicator">
-        <span>👈</span> Swipe between Chapters <span>👉</span>
+        <span><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg></span> Swipe between Chapters <span><svg class="ui-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
       </div>
     </div>
 
@@ -219,40 +217,40 @@ require_once __DIR__ . '/../layouts/header.php';
 
         <div class="story-card-body">
           <div class="comp-card-badge" style="background: rgba(239, 68, 68, 0.15); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.3); font-size: 0.75rem; padding: 3px 10px; margin-bottom: 6px;">
-            😭 Chapter 1: Doing It Alone
+            <svg class="ui-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 16s-1.5-2-4-2-4 2-4 2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg> Chapter 1: Doing It Alone
           </div>
           <h3 class="story-card-heading text-danger">The Homework Nightmare</h3>
           <ul class="comp-list story-compact-list">
             <li>
-              <span class="comp-icon">❌</span>
+              <span class="comp-icon"><svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg></span>
               <div class="story-point-text">
                 <strong class="point-label">Deadline Panic:</strong>
                 <span class="point-desc">3:00 AM confusion over strict assignment rubrics.</span>
               </div>
             </li>
             <li>
-              <span class="comp-icon">❌</span>
+              <span class="comp-icon"><svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg></span>
               <div class="story-point-text">
                 <strong class="point-label">Endless Research:</strong>
                 <span class="point-desc">Paywalled journals &amp; tedious citation formatting.</span>
               </div>
             </li>
             <li>
-              <span class="comp-icon">❌</span>
+              <span class="comp-icon"><svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg></span>
               <div class="story-point-text">
                 <strong class="point-label">Coding Nightmare:</strong>
                 <span class="point-desc">Sleepless all-nighters debugging mysterious errors.</span>
               </div>
             </li>
             <li>
-              <span class="comp-icon">❌</span>
+              <span class="comp-icon"><svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg></span>
               <div class="story-point-text">
                 <strong class="point-label">Time Crunch:</strong>
                 <span class="point-desc">Racing against the clock with zero sleep before submission.</span>
               </div>
             </li>
             <li>
-              <span class="comp-icon">❌</span>
+              <span class="comp-icon"><svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg></span>
               <div class="story-point-text">
                 <strong class="point-label">Plagiarism Anxiety:</strong>
                 <span class="point-desc">Constant fear of accidental similarity &amp; AI flags.</span>
@@ -273,7 +271,7 @@ require_once __DIR__ . '/../layouts/header.php';
 
         <div class="story-card-body">
           <div class="comp-card-badge" style="background: rgba(0, 194, 255, 0.15); color: #38bdf8; border: 1px solid rgba(0, 194, 255, 0.35); font-size: 0.75rem; padding: 3px 10px; margin-bottom: 6px;">
-            😎 Chapter 2: With Panda &amp; Tristara
+            <svg class="ui-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg> Chapter 2: With Panda &amp; Tristara
           </div>
           <h3 class="story-card-heading text-cyan">The Magic Buddy Experience</h3>
           <ul class="comp-list story-compact-list">
@@ -327,7 +325,7 @@ require_once __DIR__ . '/../layouts/header.php';
 </section>
 
 <!-- ==============================
-     SECTION 3 — HOW IT WORKS (PANDA & LYRA 4-STEP ZIG-ZAG WORKFLOW)
+     SECTION 3 - HOW IT WORKS (PANDA & LYRA 4-STEP ZIG-ZAG WORKFLOW)
      ============================== -->
 <section class="how-it-works" id="how-it-works">
   <!-- Dynamic Paper Airplane SVG Flight Path (Panda & Lyra Origami Flight Style) -->
@@ -348,7 +346,7 @@ require_once __DIR__ . '/../layouts/header.php';
 
   <div class="container">
     <div class="how-header reveal" style="text-align: center;">
-      <div class="funky-badge cyan" style="font-size: 0.8rem; padding: 5px 16px;">✈️ HOW IT WORKS</div>
+      <div class="funky-badge cyan" style="font-size: 0.8rem; padding: 5px 16px;"><svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> HOW IT WORKS</div>
       <h2 class="section-title" style="margin-top: 12px; font-size: clamp(1.8rem, 3.2vw, 2.5rem);">From Problem to Perfect Assignment</h2>
       <p class="section-desc" style="margin: 0 auto; max-width: 580px; font-size: 1rem;">Just 4 simple steps. Your assignment, our priority.</p>
     </div>
@@ -361,7 +359,7 @@ require_once __DIR__ . '/../layouts/header.php';
             <div style="position: relative; display: flex; justify-content: center; align-items: center; background: transparent; border: none; box-shadow: none;">
               <img src="assets/images/how_it_works_stage1.png?v=clean_panda_lyra_v34" 
                    srcset="assets/images/how_it_works_stage1.png?v=clean_panda_lyra_v34 1x, assets/images/how_it_works_stage1@2x.png?v=clean_panda_lyra_v34 2x" 
-                   alt="Step 1: Submit Your Assignment Requirements — Lyra &amp; Panda" 
+                   alt="Step 1: Submit Your Assignment Requirements - Lyra &amp; Panda" 
                    class="step-art-img"
                    style="width: 100%; max-width: 500px; max-height: 440px; height: auto; display: block; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 15px 35px rgba(0, 194, 255, 0.2)); border: none; background: transparent;">
             </div>
@@ -398,7 +396,7 @@ require_once __DIR__ . '/../layouts/header.php';
             <div style="position: relative; display: flex; justify-content: center; align-items: center; background: transparent; border: none; box-shadow: none;">
               <img src="assets/images/how_it_works_stage2.png?v=clean_panda_lyra_v34" 
                    srcset="assets/images/how_it_works_stage2.png?v=clean_panda_lyra_v34 1x, assets/images/how_it_works_stage2@2x.png?v=clean_panda_lyra_v34 2x" 
-                   alt="Step 2: In-Depth Review — Detective Panda Analyzing" 
+                   alt="Step 2: In-Depth Review - Detective Panda Analyzing" 
                    class="step-art-img"
                    style="width: 100%; max-width: 500px; max-height: 440px; height: auto; display: block; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 15px 35px rgba(168, 85, 247, 0.2)); border: none; background: transparent;">
             </div>
@@ -413,7 +411,7 @@ require_once __DIR__ . '/../layouts/header.php';
             <div style="position: relative; display: flex; justify-content: center; align-items: center; background: transparent; border: none; box-shadow: none;">
               <img src="assets/images/how_it_works_stage3.png?v=stage3_spotless_v38" 
                    srcset="assets/images/how_it_works_stage3.png?v=stage3_spotless_v38 1x, assets/images/how_it_works_stage3@2x.png?v=stage3_spotless_v38 2x" 
-                   alt="Step 3: Deep Research — Panda with Holographic Sourcing" 
+                   alt="Step 3: Deep Research - Panda with Holographic Sourcing" 
                    class="step-art-img"
                    style="width: 100%; max-width: 500px; max-height: 440px; height: auto; display: block; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 15px 35px rgba(0, 194, 255, 0.2)); border: none; background: transparent;">
             </div>
@@ -438,7 +436,7 @@ require_once __DIR__ . '/../layouts/header.php';
           <div class="gadget-card-tag" style="background: rgba(244, 63, 94, 0.15); color: #e11d48; border: 1px solid rgba(244, 63, 94, 0.3);">Step 4 · Guaranteed A+ Handover</div>
           <div class="step-number" style="background: linear-gradient(135deg, #f43f5e, #be123c);">4</div>
           <h3>Assignment Delivered</h3>
-          <p>We craft a well-researched, original and high-quality assignment — ready for you on time, complete with an official Turnitin originality and AI similarity report.</p>
+          <p>We craft a well-researched, original and high-quality assignment - ready for you on time, complete with an official Turnitin originality and AI similarity report.</p>
           <div class="step-features">
             <div class="step-feature"><svg viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> On Time, Always: Delivered with care before deadline</div>
             <div class="step-feature"><svg viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> 100% Original: Verified Turnitin similarity &amp; AI report</div>
@@ -450,7 +448,7 @@ require_once __DIR__ . '/../layouts/header.php';
             <div style="position: relative; display: flex; justify-content: center; align-items: center; background: transparent; border: none; box-shadow: none;">
               <img src="assets/images/how_it_works_stage4.png?v=clean_panda_lyra_v34" 
                    srcset="assets/images/how_it_works_stage4.png?v=clean_panda_lyra_v34 1x, assets/images/how_it_works_stage4@2x.png?v=clean_panda_lyra_v34 2x" 
-                   alt="Step 4: Assignment Delivered — Lyra &amp; Panda Done!" 
+                   alt="Step 4: Assignment Delivered - Lyra &amp; Panda Done!" 
                    class="step-art-img"
                    style="width: 100%; max-width: 500px; max-height: 440px; height: auto; display: block; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 15px 35px rgba(244, 63, 94, 0.2)); border: none; background: transparent;">
             </div>
@@ -462,14 +460,14 @@ require_once __DIR__ . '/../layouts/header.php';
 </section>
 
 <!-- ==============================
-     SECTION 4 — SERVICES (PANDA & LYRA'S ACADEMIC ARSENAL)
+     SECTION 4 - SERVICES (PANDA & LYRA'S ACADEMIC ARSENAL)
      ============================== -->
 <section class="services" id="services">
   <div class="container">
     <div class="services-header reveal" style="text-align: center;">
-      <div class="funky-badge yellow" style="font-size: 0.8rem; padding: 5px 16px;">✨ PANDA &amp; LYRA'S ACADEMIC ARSENAL</div>
+      <div class="funky-badge yellow" style="font-size: 0.8rem; padding: 5px 16px;"><svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg> PANDA &amp; LYRA'S ACADEMIC ARSENAL</div>
       <h2 class="section-title" style="margin-top: 12px; font-size: clamp(1.8rem, 3.2vw, 2.5rem);">Panda's Magic Gadgets for Every Academic Challenge</h2>
-      <p class="section-desc" style="margin: 0 auto; max-width: 680px; font-size: 1rem;">From full-stack programming projects to 10,000-word dissertation papers — Panda &amp; Lyra's smart academic arsenal is equipped to deliver excellence across all disciplines.</p>
+      <p class="section-desc" style="margin: 0 auto; max-width: 680px; font-size: 1rem;">From full-stack programming projects to 10,000-word dissertation papers - Panda &amp; Lyra's smart academic arsenal is equipped to deliver excellence across all disciplines.</p>
     </div>
 
     <div class="services-grid">
@@ -537,7 +535,7 @@ require_once __DIR__ . '/../layouts/header.php';
             <polygon points="12,10 14,14 18,14 15,16 16,20 12,18 8,20 9,16 6,14 10,14" fill="#ffd200"/>
           </svg>
         </div>
-        <h3>Urgent 6–12h Deadlines</h3>
+        <h3>Urgent 6-12h Deadlines</h3>
         <p>Emergency express assistance when submission deadlines are looming. 24/7 dedicated subject specialists mobilize to deliver guaranteed on-time results without compromising quality.</p>
         <a href="https://wa.me/919313118267?text=Urgent%20Panda%20Time-Warp%20Help%20Needed!" target="_blank" class="service-arrow">Activate Time-Warp <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
       </div>
@@ -561,7 +559,7 @@ require_once __DIR__ . '/../layouts/header.php';
       <!-- Service Card 6: Smart Data Synthesizer -->
       <div class="service-card reveal">
         <div class="service-card-badge-row">
-          <span class="gadget-card-tag yellow" style="background: rgba(245, 158, 11, 0.15); color: #d97706; border-color: rgba(245, 158, 11, 0.3);">📊 Gadget #06 · Data Synthesizer</span>
+          <span class="gadget-card-tag yellow" style="background: rgba(245, 158, 11, 0.15); color: #d97706; border-color: rgba(245, 158, 11, 0.3);"><svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Gadget #06 · Data Synthesizer</span>
         </div>
         <div class="service-icon" style="background: rgba(245, 158, 11, 0.12); border: 1.5px solid #f59e0b;">
           <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
@@ -580,14 +578,14 @@ require_once __DIR__ . '/../layouts/header.php';
 </section>
 
 <!-- ==============================
-     SECTION 5 — SUBJECTS
+     SECTION 5 - SUBJECTS
      ============================== -->
 <section class="subjects" id="subjects">
   <div class="container">
     <div class="subjects-header reveal">
-      <div class="section-label" style="color: #009fe3;">✨ Global Academic Network</div>
+      <div class="section-label" style="color: #009fe3;"><svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg> Global Academic Network</div>
       <h2 class="section-title">Specialist Scholars Across 50+ Subjects</h2>
-      <p class="section-desc">From machine learning models to econometric research — Panda &amp; Lyra connect you with top domain scholars and university specialists worldwide.</p>
+      <p class="section-desc">From machine learning models to econometric research - Panda &amp; Lyra connect you with top domain scholars and university specialists worldwide.</p>
     </div>
 
     <!-- GLOBE THEME ORBIT -->
@@ -717,13 +715,13 @@ require_once __DIR__ . '/../layouts/header.php';
 
 
 <!-- ==============================
-     SECTION 6 — WHY CHOOSE US
+     SECTION 6 - WHY CHOOSE US
      ============================== -->
 <section class="why-us" id="guarantees">
   <div class="container">
     <div class="why-header reveal" style="text-align: center;">
       <div class="funky-badge yellow" style="font-size: 0.8rem; padding: 5px 16px; margin: 0 auto 12px; display: inline-block;">
-        ✨ PANDA &amp; LYRA'S IRONCLAD PROMISE
+        <svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg> PANDA &amp; LYRA'S IRONCLAD PROMISE
       </div>
       <h2 class="section-title" style="margin-top: 10px; font-size: clamp(1.8rem, 3.2vw, 2.5rem);">
         6 Unbeatable Academic Guarantees
@@ -788,7 +786,7 @@ require_once __DIR__ . '/../layouts/header.php';
           <div class="why-icon" style="background: rgba(245, 158, 11, 0.15); border: 1.5px solid #f59e0b;">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           </div>
-          <span class="gadget-card-tag bread" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35);">💬 24/7 Live Buddy</span>
+          <span class="gadget-card-tag bread" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35);"><svg class="ui-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> 24/7 Live Buddy</span>
         </div>
         <h3>Round-the-Clock Support</h3>
         <p>Direct WhatsApp, email, and live messaging with dedicated academic mentors ready to help across all global timezones.</p>
@@ -809,7 +807,7 @@ require_once __DIR__ . '/../layouts/header.php';
   </div>
 </section>
 <!-- ==============================
-     SECTION 7 — ACHIEVEMENTS
+     SECTION 7 - ACHIEVEMENTS
      ============================== -->
 <section class="achievements">
   <div class="container">
@@ -853,7 +851,7 @@ require_once __DIR__ . '/../layouts/header.php';
 
 
 <!-- ==============================
-     SECTION 8 — TESTIMONIALS
+     SECTION 8 - TESTIMONIALS
      ============================== -->
 <section class="testimonials">
   <div class="container">
@@ -892,7 +890,7 @@ require_once __DIR__ . '/../layouts/header.php';
       <div class="test-card">
         <div class="test-stars"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
         <p class="test-text"><span class="gadget-card-tag time" style="margin-bottom: 12px; font-size: 0.7rem;">Solved with Originality Shield 🛡️</span>
-        <p class="test-text">"From marketing case studies to financial models — Tristara has been my go-to throughout my MBA. Their team truly understands academic standards."</p>
+        <p class="test-text">"From marketing case studies to financial models - Tristara has been my go-to throughout my MBA. Their team truly understands academic standards."</p>
         <div class="test-author"><div class="test-avatar">CP</div><div><div class="test-name">Carlos P.</div><div class="test-meta"><span class="test-flag">🇨🇦</span> MBA · Canada</div></div></div>
       </div>
       <div class="test-card">
@@ -907,7 +905,7 @@ require_once __DIR__ . '/../layouts/header.php';
 
 
 <!-- ==============================
-     SECTION 9 — CONTACT
+     SECTION 9 - CONTACT
      ============================== -->
 <section class="contact" id="contact">
   <div class="container">
@@ -916,7 +914,7 @@ require_once __DIR__ . '/../layouts/header.php';
         <span style="width: 8px; height: 8px; border-radius: 50%; background: #00c2ff; box-shadow: 0 0 10px #00c2ff;"></span>
         Get Instant Assistance
       </div>
-      <h2 style="color: #0b2479 !important; font-size: clamp(2.1rem, 3.8vw, 2.85rem); font-weight: 800; line-height: 1.22; margin-bottom: 18px;">Send Your Task to<br><span class="gradient-text">Panda &amp; Lyra's Academic Team</span></h2>
+      <h2 style="color: #0b2479 !important; font-size: clamp(2.1rem, 3.8vw, 2.85rem); font-weight: 800; line-height: 1.22; margin-bottom: 18px;">Send Your Task to<br>Panda &amp; Lyra's Academic Team</h2>
       <p style="color: #475569 !important; font-size: 1.05rem; line-height: 1.7; margin-bottom: 24px; font-weight: 500;">Upload your assignment brief and deadline. Our academic specialists will review your requirements in under 2 hours with a custom solution and quotation.</p>
       
       <!-- Free Floating Lyra & Panda Image (No enclosed box, no borders) -->
@@ -948,15 +946,41 @@ require_once __DIR__ . '/../layouts/header.php';
       </div>
     </div>
     <div class="contact-form reveal-right" style="background: #ffffff !important; border: 1.5px solid #dce8f8 !important; box-shadow: 0 20px 50px rgba(11, 36, 121, 0.08) !important; border-radius: 24px !important; padding: 40px 36px !important;">
+      <?php
+        $googleUser = $_SESSION['google_user'] ?? null;
+        $oauthNotice = $_SESSION['oauth_notice'] ?? null;
+        unset($_SESSION['oauth_notice']);
+      ?>
+      <?php if (!empty($oauthNotice)): ?>
+        <div style="margin-bottom: 16px; padding: 12px 14px; border-radius: 12px; background: #fef3c7; border: 1px solid #fcd34d; color: #92400e; font-size: 0.88rem; font-weight: 600;">
+          <?php echo htmlspecialchars($oauthNotice); ?>
+        </div>
+      <?php endif; ?>
+      <?php if (!empty($googleUser)): ?>
+        <div style="margin-bottom: 18px; padding: 12px 16px; border-radius: 12px; background: #ecfdf5; border: 1.5px solid #a7f3d0; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+          <div style="display: flex; align-items: center; gap: 10px; font-size: 0.88rem; color: #065f46; font-weight: 600;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Verified via Google: <strong><?php echo htmlspecialchars($googleUser['email']); ?></strong></span>
+          </div>
+          <a href="index.php?url=auth/logout&amp;redirect=home" style="font-size: 0.82rem; color: #059669; font-weight: 700; text-decoration: underline;">Disconnect</a>
+        </div>
+      <?php else: ?>
+        <div style="margin-bottom: 18px;">
+          <a href="index.php?url=auth/google&amp;redirect=home" style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 12px 16px; border-radius: 12px; background: #ffffff; border: 1.5px solid #cbd5e1; color: #0f172a; font-weight: 700; font-size: 0.92rem; text-decoration: none; transition: border-color 0.2s, box-shadow 0.2s;">
+            <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-8.97Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/><path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/></svg>
+            <span>Continue with Google (Auto-fill Verified Email)</span>
+          </a>
+        </div>
+      <?php endif; ?>
       <form onsubmit="handleSubmit(event)">
         <div class="form-group">
           <label style="color: #0b2479 !important; font-weight: 700 !important; font-size: 0.92rem !important; margin-bottom: 8px !important; display: block;">Full Name *</label>
-          <input type="text" name="full_name" placeholder="Enter your full name" required style="background: #f8faff !important; border: 1.5px solid #cbd5e1 !important; color: #0b2479 !important; font-weight: 600 !important; border-radius: 12px !important; padding: 13px 16px !important; width: 100% !important;">
+          <input type="text" name="full_name" placeholder="Enter your full name" value="<?php echo htmlspecialchars($googleUser['name'] ?? ''); ?>" required style="background: #f8faff !important; border: 1.5px solid #cbd5e1 !important; color: #0b2479 !important; font-weight: 600 !important; border-radius: 12px !important; padding: 13px 16px !important; width: 100% !important;">
         </div>
         <div class="form-row">
           <div class="form-group">
             <label style="color: #0b2479 !important; font-weight: 700 !important; font-size: 0.92rem !important; margin-bottom: 8px !important; display: block;">Email Address *</label>
-            <input type="email" name="email" placeholder="you@university.ac.uk" required style="background: #f8faff !important; border: 1.5px solid #cbd5e1 !important; color: #0b2479 !important; font-weight: 600 !important; border-radius: 12px !important; padding: 13px 16px !important; width: 100% !important;">
+            <input type="email" name="email" placeholder="you@university.ac.uk" value="<?php echo htmlspecialchars($googleUser['email'] ?? ''); ?>" required style="background: #f8faff !important; border: 1.5px solid #cbd5e1 !important; color: #0b2479 !important; font-weight: 600 !important; border-radius: 12px !important; padding: 13px 16px !important; width: 100% !important;">
           </div>
           <div class="form-group">
             <label style="color: #0b2479 !important; font-weight: 700 !important; font-size: 0.92rem !important; margin-bottom: 8px !important; display: block;">Subject / Discipline *</label>
@@ -988,7 +1012,11 @@ require_once __DIR__ . '/../layouts/header.php';
           <label style="color: #0b2479 !important; font-weight: 700 !important; font-size: 0.92rem !important; margin-bottom: 8px !important; display: block;">Assignment Details &amp; Rubric Instructions *</label>
           <textarea name="instructions" placeholder="Describe your assignment requirements, special instructions, and any reference materials..." required style="background: #f8faff !important; border: 1.5px solid #cbd5e1 !important; color: #0b2479 !important; font-weight: 500 !important; border-radius: 12px !important; padding: 13px 16px !important; width: 100% !important; min-height: 120px;"></textarea>
         </div>
-        <button type="submit" class="form-submit" style="background: linear-gradient(135deg, #0b2479 0%, #009fe3 100%) !important; color: #ffffff !important; font-weight: 800 !important; font-size: 1.05rem !important; border-radius: 14px !important; padding: 16px 28px !important; border: none !important; cursor: pointer !important; width: 100% !important; box-shadow: 0 8px 24px rgba(0, 159, 227, 0.35) !important;">Get Assignment Solution Now 🚀 →</button>
+                <label style="display: flex; align-items: flex-start; gap: 10px; font-size: 0.84rem; color: #475569; margin: 4px 0 18px; cursor: pointer; line-height: 1.5; text-align: left;">
+          <input type="checkbox" name="consent_given" value="1" required style="margin-top: 3px; width: 16px; height: 16px; accent-color: #1d68ff; flex-shrink: 0;">
+          <span>I agree to the <a href="index.php?url=privacy-policy" target="_blank" style="color: #1d68ff; font-weight: 600;">Privacy Policy</a> and <a href="index.php?url=terms-of-service" target="_blank" style="color: #1d68ff; font-weight: 600;">Terms of Service</a>, and consent to Tristara IT Solutions collecting my contact and project details.</span>
+        </label>
+        <button type="submit" class="form-submit" style="background: linear-gradient(135deg, #0b2479 0%, #009fe3 100%) !important; color: #ffffff !important; font-weight: 800 !important; font-size: 1.05rem !important; border-radius: 14px !important; padding: 16px 28px !important; border: none !important; cursor: pointer !important; width: 100% !important; box-shadow: 0 8px 24px rgba(0, 159, 227, 0.35) !important;">Get Assignment Solution Now <svg class="ui-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg> →</button>
       </form>
     </div>
   </div>
@@ -996,7 +1024,7 @@ require_once __DIR__ . '/../layouts/header.php';
 
 
 <!-- ==============================
-     SECTION 10 — FAQ
+     SECTION 10 - FAQ
      ============================== -->
 <section class="faq" id="faq">
   <div class="container">
@@ -1012,7 +1040,7 @@ require_once __DIR__ . '/../layouts/header.php';
       </div>
       <div class="faq-item reveal">
         <div class="faq-question" onclick="toggleFaq(this)">Which subjects, code languages, and academic levels do you cover?<div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div>
-        <div class="faq-answer"><div class="faq-answer-inner">We cover 50+ subjects including Computer Science, Engineering, Mathematics, Business Management, Finance, Marketing, Statistics, Healthcare, Economics, Data Science, Information Technology, and many more. If your subject isn't listed, reach out — we likely have an expert for it.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">We cover 50+ subjects including Computer Science, Engineering, Mathematics, Business Management, Finance, Marketing, Statistics, Healthcare, Economics, Data Science, Information Technology, and many more. If your subject isn't listed, reach out - we likely have an expert for it.</div></div>
       </div>
       <div class="faq-item reveal">
         <div class="faq-question" onclick="toggleFaq(this)">Can you handle emergency 6-to-12 hour deadlines with Zen Time-Warp speed?<div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></div>
@@ -1113,6 +1141,30 @@ function switchGadget(gadgetId, btnEl) {
     box.style.transform = 'translateY(0)';
   }, 200);
 }</script>
+
+
+<!-- Structured Data (SEO) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Tristara IT Solutions",
+  "url": "https://tristaraitsolutions.com/",
+  "description": "24/7 academic assistance, programming projects, research papers, dissertations, and data analysis with 100% plagiarism-free Turnitin verification.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Surat",
+    "addressRegion": "Gujarat",
+    "addressCountry": "IN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+91-93131-18267",
+    "contactType": "customer support",
+    "availableLanguage": "English"
+  }
+}
+</script>
 
 <?php
 require_once __DIR__ . '/../layouts/footer.php';

@@ -4,7 +4,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <div class="footer-logo">
-          <img src="assets/images/tristara-official-logo.png" alt="Tristara IT Solutions" style="height: 38px; width: auto; max-width: 170px;">
+          <img src="assets/images/tristara-official-logo.png?v=aligned_v84" alt="Tristara IT Solutions" class="footer-logo-img">
         </div>
         <p class="footer-tagline">
           Craft Your Digital Future &middot; Academic Writing, Software Engineering, Research Guidance &amp; Statistical Analysis.
@@ -47,26 +47,85 @@
           <li><a href="index.php?url=services">Services</a></li>
           <li><a href="index.php?url=how-it-works">How It Works</a></li>
           <li><a href="index.php?url=contact">Contact</a></li>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Terms of Service</a></li>
+          <li><a href="index.php?url=privacy-policy">Privacy Policy</a></li>
+          <li><a href="index.php?url=terms-of-service">Terms of Service</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <p>&copy; 2026 Tristara IT Solutions. All rights reserved.</p>
       <div class="footer-legal">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
-        <a href="#">Cookie Policy</a>
+        <a href="index.php?url=privacy-policy">Privacy Policy</a>
+        <a href="index.php?url=terms-of-service">Terms of Service</a>
+        <a href="#cookie-preferences" onclick="openCookiePreferences(event)">Cookie Policy</a>
       </div>
     </div>
   </div>
 </footer>
+
+
+<!-- COOKIE CONSENT BANNER -->
+<div id="cookieConsentBanner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie Consent" style="display: none;">
+  <div class="cookie-banner-inner">
+    <div class="cookie-banner-text">
+      <div class="cookie-banner-title">
+        <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        <span>Cookie &amp; Privacy Preferences</span>
+      </div>
+      <p>
+        We use essential cookies to keep this website secure and functional, and optional analytics cookies to improve your experience. Read our <a href="index.php?url=privacy-policy">Privacy Policy</a>.
+      </p>
+    </div>
+    <div class="cookie-banner-actions">
+      <button type="button" class="cookie-btn cookie-btn-outline" onclick="openCookiePreferences(event)">Manage Preferences</button>
+      <button type="button" class="cookie-btn cookie-btn-secondary" onclick="rejectNonEssentialCookies()">Reject Non-Essential</button>
+      <button type="button" class="cookie-btn cookie-btn-primary" onclick="acceptAllCookies()">Accept All</button>
+    </div>
+  </div>
+</div>
+
+<!-- COOKIE PREFERENCES MODAL -->
+<div id="cookiePreferencesModal" class="cookie-modal-backdrop" role="dialog" aria-modal="true" aria-label="Manage Cookie Preferences" style="display: none;">
+  <div class="cookie-modal-card">
+    <div class="cookie-modal-header">
+      <h3>Manage Cookie Preferences</h3>
+      <button type="button" class="cookie-modal-close" onclick="closeCookiePreferences()" aria-label="Close">&times;</button>
+    </div>
+    <p class="cookie-modal-desc">
+      Choose which cookies you allow Tristara IT Solutions to use. You can update these settings anytime via the Cookie Policy link in the footer.
+    </p>
+    <div class="cookie-pref-list">
+      <div class="cookie-pref-item">
+        <div>
+          <strong>Strictly Necessary Cookies</strong>
+          <p>Required for core navigation, session security, and form submission.</p>
+        </div>
+        <span class="cookie-always-on">Always Active</span>
+      </div>
+      <div class="cookie-pref-item">
+        <div>
+          <strong>Analytics &amp; Performance Cookies</strong>
+          <p>Helps us understand page performance and improve user experience.</p>
+        </div>
+        <label class="cookie-switch" aria-label="Toggle Analytics Cookies">
+          <input type="checkbox" id="cookieAnalyticsToggle">
+          <span class="cookie-slider"></span>
+        </label>
+      </div>
+    </div>
+    <div class="cookie-modal-footer">
+      <button type="button" class="cookie-btn cookie-btn-secondary" onclick="rejectNonEssentialCookies()">Reject Non-Essential</button>
+      <button type="button" class="cookie-btn cookie-btn-outline-dark" onclick="saveCookiePreferences()">Save Preferences</button>
+      <button type="button" class="cookie-btn cookie-btn-primary" onclick="acceptAllCookies()">Accept All</button>
+    </div>
+  </div>
+</div>
 
 <!-- JavaScript -->
 <script src="js/animations.js"></script>
 <script src="js/airplane-workflow.js?v=clean_free_images_v28"></script>
 <script src="js/zigzag-tracker.js"></script>
 <script src="js/main.js"></script>
+<script src="js/cookie-consent.js?v=v86"></script>
 </body>
 </html>

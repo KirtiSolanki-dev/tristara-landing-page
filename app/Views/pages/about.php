@@ -1,17 +1,19 @@
 <?php
-$pageTitle = 'About Us — Tristara IT Solutions | Craft Your Digital Future';
+$pageTitle = 'About Us - Tristara IT Solutions | Craft Your Digital Future';
 $currentPage = 'about';
+$pageDescription = 'Learn about Tristara IT Solutions, our Ph.D. researchers and software engineers, and our 4-stage academic quality audit workflow serving students in 30+ countries.';
+$canonicalUrl = 'https://tristaraitsolutions.com/about';
 require_once __DIR__ . '/../layouts/header.php';
 ?>
 
 <!-- PAGE HEADER (DARK THEME) -->
-<section style="padding: 140px 0 70px; background: radial-gradient(circle at 50% 15%, rgba(0, 194, 255, 0.18) 0%, transparent 65%), radial-gradient(circle at 85% 60%, rgba(123, 97, 255, 0.12) 0%, transparent 55%), #071528; text-align: center; border-bottom: 1px solid rgba(0, 194, 255, 0.18); position: relative; overflow: hidden;">
+<section class="page-hero-fullscreen" style="padding: 140px 0 70px; background: radial-gradient(circle at 50% 15%, rgba(0, 194, 255, 0.18) 0%, transparent 65%), radial-gradient(circle at 85% 60%, rgba(123, 97, 255, 0.12) 0%, transparent 55%), #071528; text-align: center; border-bottom: 1px solid rgba(0, 194, 255, 0.18); position: relative; overflow: hidden;">
   <div class="container" style="position: relative; z-index: 2;">
     <div class="hero-badge funky-badge yellow" style="margin-bottom: 18px; display: inline-flex; align-items: center; gap: 8px; background: rgba(245, 158, 11, 0.15); border: 1.5px solid rgba(245, 158, 11, 0.45); color: #facc15; font-weight: 800; padding: 7px 20px; border-radius: 999px; box-shadow: 0 0 25px rgba(245, 158, 11, 0.22); text-transform: uppercase; font-size: 0.82rem; letter-spacing: 0.8px;">
-      <span>✨</span> Panda &amp; Lyra's Smart Academic Mission
+      Panda &amp; Lyra's Smart Academic Mission
     </div>
     <h1 style="font-size: clamp(2.4rem, 4.5vw, 3.5rem); font-weight: 800; color: #ffffff; margin-bottom: 18px; line-height: 1.25; letter-spacing: -0.5px;">
-      About <span class="gradient-text" style="background: linear-gradient(135deg, #00C2FF 0%, #38bdf8 50%, #818cf8 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Tristara IT Solutions</span>
+      About Tristara IT Solutions
     </h1>
     <p class="section-desc" style="margin: 0 auto; max-width: 740px; font-size: 1.15rem; color: #cbd5e1; line-height: 1.8; font-weight: 400;">
       Where smart academic companion gadgets meet enterprise software engineering. Empowering students across 30+ countries to ace their university coursework without homework panic!
@@ -143,7 +145,7 @@ require_once __DIR__ . '/../layouts/header.php';
         </div>
         <h4 style="font-size: 1.1rem; font-weight: 700; color: #0b2479; margin-bottom: 10px;">Infinite Backpack Synthesis</h4>
         <p style="color: #64748b; font-size: 0.9rem; line-height: 1.6;">
-          Subject specialist drafts solutions or executes code, integrating recent peer-reviewed studies (2020–2026).
+          Subject specialist drafts solutions or executes code, integrating recent peer-reviewed studies (2020-2026).
         </p>
       </div>
 
@@ -304,7 +306,7 @@ require_once __DIR__ . '/../layouts/header.php';
 
         <div style="margin-top: 24px; padding: 16px 20px; background: rgba(37, 99, 235, 0.06); border-radius: 14px; border: 1px solid rgba(37, 99, 235, 0.15); text-align: center;">
           <p style="color: #2563EB; font-weight: 600; font-size: 0.88rem; margin: 0;">
-            ⭐ 98.4% On-Time Delivery Guarantee Across All Timezones
+            98.4% On-Time Delivery Guarantee Across All Timezones
           </p>
         </div>
       </div>

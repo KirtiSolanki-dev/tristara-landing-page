@@ -1,5 +1,5 @@
 /* ===================================================
-   TRISTARA IT SOLUTIONS — zigzag-tracker.js
+   TRISTARA IT SOLUTIONS - zigzag-tracker.js
    Dynamic SVG zig-zag path connector & smooth node tracking.
    =================================================== */
 

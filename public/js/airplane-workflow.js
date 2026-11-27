@@ -1,5 +1,5 @@
 /* ===================================================
-   TRISTARA IT SOLUTIONS — airplane-workflow.js
+   TRISTARA IT SOLUTIONS - airplane-workflow.js
    Dynamic SVG curved flight path computation & 
    smooth scroll-driven paper airplane flight animation.
    (PANDA & LYRA ZIG-ZAG PATTERN)
