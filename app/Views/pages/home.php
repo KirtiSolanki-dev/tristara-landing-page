@@ -483,8 +483,8 @@ require_once __DIR__ . '/../layouts/header.php';
             <circle cx="22" cy="18" r="3" fill="#22c55e"/>
           </svg>
         </div>
-        <h3>Assignment Assistance</h3>
-        <p>Master essays, comprehensive reports, case studies, and critical reviews with scholarly depth and 100% human-crafted writing formatted strictly to APA, Harvard, IEEE, or MLA.</p>
+        <h3 style="color: #ffffff;">Assignment Assistance</h3>
+        <p style="color: #e2e8f0;">Master essays, comprehensive reports, case studies, and critical reviews with scholarly depth and 100% human-crafted writing formatted strictly to APA, Harvard, IEEE, or MLA.</p>
         <a href="index.php?url=contact&service=assignments" class="service-arrow">Deploy Bamboo Brainstormer <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
       </div>
 
@@ -501,8 +501,8 @@ require_once __DIR__ . '/../layouts/header.php';
             <polygon points="32,10 34,14 38,15 35,18 36,22 32,20 28,22 29,18 26,15 30,14" fill="#ffd200"/>
           </svg>
         </div>
-        <h3>Programming Projects</h3>
-        <p>Full-stack development, algorithms, system architecture, and 100% bug-free code across Python, Java, C++, React, and SQL with automated unit tests and setup guides.</p>
+        <h3 style="color: #ffffff;">Programming Projects</h3>
+        <p style="color: #e2e8f0;">Full-stack development, algorithms, system architecture, and 100% bug-free code across Python, Java, C++, React, and SQL with automated unit tests and setup guides.</p>
         <a href="index.php?url=contact&service=programming" class="service-arrow">Deploy Star Code Wand <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
       </div>
 
@@ -518,8 +518,8 @@ require_once __DIR__ . '/../layouts/header.php';
             <polygon points="22,18 23.5,21 27,21.5 24.5,24 25,27.5 22,25.5 19,27.5 19.5,24 17,21.5 20.5,21" fill="#ffd200"/>
           </svg>
         </div>
-        <h3>Research Papers</h3>
-        <p>Peer-reviewed literature surveys from 10M+ Scopus, IEEE &amp; PubMed journals with verified DOI citations, empirical data synthesis, and publication-ready formatting.</p>
+        <h3 style="color: #ffffff;">Research Papers</h3>
+        <p style="color: #e2e8f0;">Peer-reviewed literature surveys from 10M+ Scopus, IEEE &amp; PubMed journals with verified DOI citations, empirical data synthesis, and publication-ready formatting.</p>
         <a href="index.php?url=contact&service=research" class="service-arrow">Access Infinite Backpack <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
       </div>
 
@@ -535,8 +535,8 @@ require_once __DIR__ . '/../layouts/header.php';
             <polygon points="12,10 14,14 18,14 15,16 16,20 12,18 8,20 9,16 6,14 10,14" fill="#ffd200"/>
           </svg>
         </div>
-        <h3>Urgent 6-12h Deadlines</h3>
-        <p>Emergency express assistance when submission deadlines are looming. 24/7 dedicated subject specialists mobilize to deliver guaranteed on-time results without compromising quality.</p>
+        <h3 style="color: #ffffff;">Urgent 6-12h Deadlines</h3>
+        <p style="color: #e2e8f0;">Emergency express assistance when submission deadlines are looming. 24/7 dedicated subject specialists mobilize to deliver guaranteed on-time results without compromising quality.</p>
         <a href="https://wa.me/919313118267?text=Urgent%20Panda%20Time-Warp%20Help%20Needed!" target="_blank" class="service-arrow">Activate Time-Warp <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
       </div>
 
@@ -551,8 +551,8 @@ require_once __DIR__ . '/../layouts/header.php';
             <polyline points="16 21 20 25 28 17" stroke="#7e22ce" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </div>
-        <h3>Dissertation &amp; Thesis Mentorship</h3>
-        <p>End-to-end Master's &amp; PhD thesis guidance: proposal approval, methodology, statistical data analysis, and chapter drafts backed by official Turnitin &amp; AI similarity reports.</p>
+        <h3 style="color: #ffffff;">Dissertation &amp; Thesis Mentorship</h3>
+        <p style="color: #e2e8f0;">End-to-end Master's &amp; PhD thesis guidance: proposal approval, methodology, statistical data analysis, and chapter drafts backed by official Turnitin &amp; AI similarity reports.</p>
         <a href="index.php?url=contact&service=dissertation" class="service-arrow">Deploy Originality Shield <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
       </div>
 
@@ -569,8 +569,8 @@ require_once __DIR__ . '/../layouts/header.php';
             <line x1="30" y1="28" x2="30" y2="17" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
           </svg>
         </div>
-        <h3>Data Analysis &amp; Statistics</h3>
-        <p>Advanced statistical modeling in SPSS, R, Python, STATA, and Excel with clear visual dashboards, hypothesis testing, regression analysis, and defense preparation.</p>
+        <h3 style="color: #ffffff;">Data Analysis &amp; Statistics</h3>
+        <p style="color: #e2e8f0;">Advanced statistical modeling in SPSS, R, Python, STATA, and Excel with clear visual dashboards, hypothesis testing, regression analysis, and defense preparation.</p>
         <a href="index.php?url=contact&service=data-analysis" class="service-arrow">Run Data Synthesis <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
       </div>
     </div>

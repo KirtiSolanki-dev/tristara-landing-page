@@ -30,9 +30,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/style.css?v=dark_card_p_fix_v88">
+  <link rel="stylesheet" href="css/style.css?v=nav_btns_tablet_v91">
   <link rel="stylesheet" href="css/animations.css">
-  <link rel="stylesheet" href="css/responsive.css?v=dark_card_p_fix_v88">
+  <link rel="stylesheet" href="css/responsive.css?v=nav_btns_tablet_v91">
 </head>
 <body>
 

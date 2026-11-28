@@ -3789,3 +3789,59 @@ img, svg, picture, video, canvas {
     text-align: center;
   }
 }
+
+/* ==========================================================================
+   SERVICES CARD HIGH-CONTRAST TEXT & EARLY HAMBURGER BREAKPOINT (v90)
+   ========================================================================== */
+#services .service-card h3,
+section.services .service-card h3,
+.services .service-card h3:not([style*="color:"]) {
+  color: #ffffff !important;
+}
+
+#services .service-card p,
+section.services .service-card p,
+.services .service-card p:not([style*="color:"]) {
+  color: #e2e8f0 !important;
+}
+
+#services .service-card .service-arrow {
+  color: #38bdf8 !important;
+}
+
+/* Switch ONLY nav-links to Hamburger before squeezing (769px - 1120px), keep WhatsApp & Hire Us outside */
+@media screen and (max-width: 1120px) {
+  .navbar .nav-links {
+    display: none !important;
+  }
+
+  .navbar .container {
+    padding: 0 20px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 12px !important;
+  }
+
+  .navbar .nav-btns-group {
+    display: flex !important;
+    align-items: center !important;
+    margin-left: auto !important;
+    gap: 10px !important;
+  }
+
+  .navbar .mobile-toggle {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+  }
+}
+
+/* On Phones (<= 768px), move WhatsApp & Hire Us inside Hamburger Drawer too */
+@media screen and (max-width: 768px) {
+  .navbar .nav-btns-group {
+    display: none !important;
+  }
+}
